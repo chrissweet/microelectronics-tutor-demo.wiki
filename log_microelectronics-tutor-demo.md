@@ -11,6 +11,12 @@ Chronological record of wiki activity.
 - Created wiki structure with namespaced navigation files
 - Ready for first ingest
 
+## [2026-05-17] session | Live tutoring — Lesson 1 + Lesson 2 student session
+- Student completed Lab 1 (LED + current-limiting resistor) via Socratic dialog; arrived wanting a complete answer, left understanding V_f, Ohm's law sizing, and why 20 mA is the target current
+- Student independently calculated blue-LED current (9 mA with 220 Ω) and surfaced the eye-sensitivity explanation for why blue appears dimmer — unprompted, correct
+- Student hit the Scenario 2 common-anode trap exactly as documented in [Common Anode vs Common Cathode](Common-Anode-vs-Common-Cathode): `analogWrite(redPin, 255)` → dim/muddy; diagnosed from single question (where is the long leg?); fixed with `analogWrite(redPin, 0)`; validated the wiki's predicted diagnostic chain
+- Pedagogical note: one conceptual question before delivering Lab 1 answer was sufficient to shift student from copy-paste mode to reasoning mode; they stayed engaged through two additional topics unprompted
+
 ## [2026-05-17] ingest | Curriculum PDFs and concept pages for conference demo
 - Ingested 4 curriculum PDFs from `docs/curriculum/` as source-summary pages: [Source — Curriculum Plan](Source-Curriculum-Plan), [Source — Arduino Lab Student Form](Source-Arduino-Lab-Student), [Source — Instructor Lab Form](Source-Instructor-Lab-Form), [Source — Elegoo Kit Inventory](Source-Elegoo-Kit-Inventory)
 - Authored 21 leaf concept pages across three clusters per `docs/demo/PLAN.md`: Components (10), Concepts (6), Code Patterns (5)
