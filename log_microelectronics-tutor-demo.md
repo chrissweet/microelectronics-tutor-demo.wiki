@@ -24,3 +24,9 @@ Chronological record of wiki activity.
 - Created three cluster index pages: [Components Cluster](Components-Cluster), [Concepts Cluster](Concepts-Cluster), [Code Patterns Cluster](Code-Patterns-Cluster)
 - Rewrote [Home](Home_microelectronics-tutor-demo) and [Index](index_microelectronics-tutor-demo) to reflect the populated wiki
 - Single most useful source asset: the Lesson 2 troubleshooting Q&A inside the curriculum plan PDF — RGB color mistakes, floating buttons, active vs passive buzzers, missing pinMode — drives both the demo dialogs and the diagnostic-chain pages
+
+
+## [2026-10-15] decision | Migrated to the llm-wiki plugin layout
+
+- by: Christopher Sweet via claude
+- The wiki moved from `wiki/microelectronics-tutor-demo.wiki/` to `.llm-wiki/` with the LA3D-LLM-Agents/llm-wiki-utilities migration tool; the template's scaffolding, test harness, CI and `CLAUDE.md` were removed from the host repository. What `CLAUDE.md` said beyond the plugin's guidance is now on [Home](Home_microelectronics-tutor-demo) under "Repository orientation".
